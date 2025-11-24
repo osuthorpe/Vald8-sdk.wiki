@@ -1,5 +1,3 @@
-# Welcome to Vald8
-
 **Vald8** (validate) is a minimalist, developer-first SDK for testing LLM-powered Python functions using structured JSONL datasets.
 
 ## Vision: Democratizing AI Evaluation
