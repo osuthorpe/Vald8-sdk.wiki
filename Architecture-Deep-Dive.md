@@ -1,5 +1,3 @@
-# Architecture Deep Dive
-
 This document explains the internal architecture of Vald8, the design decisions behind it, and how the components interact.
 
 ## Core Components
